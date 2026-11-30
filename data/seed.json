@@ -1,0 +1,276 @@
+{
+  "_note": "Мазмуни воқеии сайт, ки аз API-и оммавии Base44 дар 2026-11-30 гирифта шуд. Танҳо маълумоти оммавӣ: фармоишҳо ва корбарон дохил НАШУДААНД.",
+  "_excluded": [
+    "Order (маълумоти шахсии харидорон)",
+    "User (аккаунтҳо)"
+  ],
+  "_how_to_use": "Ниг. DATABASE_SETUP.md бахши 6",
+  "counts": {
+    "SiteSettings": 1,
+    "Course": 1,
+    "Lesson": 15,
+    "FreeVideo": 3,
+    "Faq": 10,
+    "BankCard": 2
+  },
+  "entities": {
+    "SiteSettings": [
+      {
+        "site_name": "SUNIY TJ ACADEMY",
+        "logo_url": null,
+        "whatsapp_number": "+992911132772",
+        "telegram_username": "",
+        "telegram_link": "",
+        "hero_title": null,
+        "hero_subtitle": null,
+        "hero_image_url": "https://media.base44.com/images/public/6b0d1fb3a307cc25f419f043/079814d5d7c5351557dae4634f101f50_generated_0c3944a0.png",
+        "intro_video_url": "",
+        "about_text": "SUNIY TJ ACADEMY — платформаи тоҷикии омӯзиши зеҳни сунъӣ. Мо ба шумо кӯмак мекунем, ки аз сифр сар карда, AI-ро дар кор ва зиндагии худ истифода баред.",
+        "contact_email": ""
+      }
+    ],
+    "Course": [
+      {
+        "title": "Курси «Зеҳни сунъӣ» — аз сифр то истифодаи практикӣ",
+        "subtitle": "Омӯзиши AI бо забони тоҷикӣ — бидуни дониши техникӣ",
+        "description": "Ин курс барои шахсоне сохта шудааст, ки мехоҳанд зеҳни сунъиро аз сифр омӯзанд. Дар дарсҳо бо забони сода фаҳмонда мешавад, ки чӣ тавр аз AI истифода бурдан, тасвир сохтан, видео сохтан, матн навиштан, реклама омода кардан ва дигар имкониятҳоро истифода бурдан мумкин аст.",
+        "price": 499.0,
+        "sale_price": 299.0,
+        "promo_text": "Нархи аксия",
+        "features": [
+          "Дарсҳо бо забони тоҷикӣ",
+          "Омӯзиш аз сифр",
+          "Шарҳи сода ва фаҳмо",
+          "Дарсҳои видеоӣ",
+          "Омӯзиши практикӣ",
+          "Истифодаи AI дар корҳои воқеӣ",
+          "Сохтани тасвир",
+          "Сохтани видео",
+          "Сохтани контент",
+          "AI барои бизнес",
+          "Дастрасӣ дар Telegram"
+        ],
+        "image_url": "https://media.base44.com/images/public/6b0d1fb3a307cc25f419f043/664e220ab5993f85d0827b48a3695368_generated_b587fd26.png",
+        "telegram_link": "",
+        "telegram_channel": null,
+        "telegram_username": "",
+        "is_active": true
+      }
+    ],
+    "Lesson": [
+      {
+        "module_title": "Модули 1. Шиносоӣ бо зеҳни сунъӣ",
+        "module_order": 1.0,
+        "title": "Зеҳни сунъӣ чист?",
+        "description": "",
+        "lesson_order": 1.0
+      },
+      {
+        "module_title": "Модули 1. Шиносоӣ бо зеҳни сунъӣ",
+        "module_order": 1.0,
+        "title": "Чӣ тавр AI кор мекунад",
+        "description": "",
+        "lesson_order": 2.0
+      },
+      {
+        "module_title": "Модули 1. Шиносоӣ бо зеҳни сунъӣ",
+        "module_order": 1.0,
+        "title": "Асбобҳои асосӣ ва бақайдгирӣ",
+        "description": "",
+        "lesson_order": 3.0
+      },
+      {
+        "module_title": "Модули 2. Матн ва контент",
+        "module_order": 2.0,
+        "title": "Навиштани матн бо AI",
+        "description": "",
+        "lesson_order": 1.0
+      },
+      {
+        "module_title": "Модули 2. Матн ва контент",
+        "module_order": 2.0,
+        "title": "Сохтани идея ва план",
+        "description": "",
+        "lesson_order": 2.0
+      },
+      {
+        "module_title": "Модули 2. Матн ва контент",
+        "module_order": 2.0,
+        "title": "Тарҷума ва таҳрири матн",
+        "description": "",
+        "lesson_order": 3.0
+      },
+      {
+        "module_title": "Модули 3. Тасвир",
+        "module_order": 3.0,
+        "title": "Сохтани тасвир аз рӯи тавсиф",
+        "description": "",
+        "lesson_order": 1.0
+      },
+      {
+        "module_title": "Модули 3. Тасвир",
+        "module_order": 3.0,
+        "title": "Тағйир додани тасвир",
+        "description": "",
+        "lesson_order": 2.0
+      },
+      {
+        "module_title": "Модули 3. Тасвир",
+        "module_order": 3.0,
+        "title": "Тасвир барои реклама",
+        "description": "",
+        "lesson_order": 3.0
+      },
+      {
+        "module_title": "Модули 4. Видео",
+        "module_order": 4.0,
+        "title": "Сохтани видео бо AI",
+        "description": "",
+        "lesson_order": 1.0
+      },
+      {
+        "module_title": "Модули 4. Видео",
+        "module_order": 4.0,
+        "title": "Овоз ва мусиқӣ",
+        "description": "",
+        "lesson_order": 2.0
+      },
+      {
+        "module_title": "Модули 4. Видео",
+        "module_order": 4.0,
+        "title": "Монтажи оддӣ",
+        "description": "",
+        "lesson_order": 3.0
+      },
+      {
+        "module_title": "Модули 5. AI барои бизнес",
+        "module_order": 5.0,
+        "title": "AI барои фурӯш",
+        "description": "",
+        "lesson_order": 1.0
+      },
+      {
+        "module_title": "Модули 5. AI барои бизнес",
+        "module_order": 5.0,
+        "title": "Автоматӣ кардани корҳои такрорӣ",
+        "description": "",
+        "lesson_order": 2.0
+      },
+      {
+        "module_title": "Модули 5. AI барои бизнес",
+        "module_order": 5.0,
+        "title": "Реклама дар Instagram ва TikTok",
+        "description": "",
+        "lesson_order": 3.0
+      }
+    ],
+    "FreeVideo": [
+      {
+        "title": "Зеҳни сунъӣ ва ChatGPT — аз куҷо оғоз кунем",
+        "description": "Муаррифии зеҳни сунъӣ ва ChatGPT: чӣ тавр кор мекунад ва аз куҷо бояд оғоз кард.",
+        "video_url": "https://youtu.be/NZWizOYT86Q",
+        "thumbnail_url": "https://i.ytimg.com/vi/NZWizOYT86Q/hqdefault.jpg",
+        "sort_order": 1.0,
+        "is_active": true
+      },
+      {
+        "title": "Сохтани суруд ва мусиқӣ бо зеҳни сунъӣ (Suno)",
+        "description": "Дар амал нишон медиҳем, ки чӣ тавр бо Suno суруд ва мусиқӣ сохтан мумкин аст.",
+        "video_url": "https://youtu.be/gM3ookFeY04",
+        "thumbnail_url": "https://i.ytimg.com/vi/gM3ookFeY04/hqdefault.jpg",
+        "sort_order": 2.0,
+        "is_active": true
+      },
+      {
+        "title": "Дарси 1: Сохтани видео ва мультик бо зеҳни сунъӣ",
+        "description": "Дарси аввал: сохтани видео ва мультик бо ёрии зеҳни сунъӣ ва навиштани промтҳо.",
+        "video_url": "https://youtu.be/sxnsEJzEjqg",
+        "thumbnail_url": "https://i.ytimg.com/vi/sxnsEJzEjqg/hqdefault.jpg",
+        "sort_order": 3.0,
+        "is_active": true
+      }
+    ],
+    "Faq": [
+      {
+        "question": "Курс барои кӣ аст?",
+        "answer": "Курс барои ҳар касе сохта шудааст, ки мехоҳад зеҳни сунъиро аз сифр омӯзад — донишҷӯ, соҳибкор, муаллим ё ҳар шахси дигар. Таҷрибаи техникӣ лозим нест.",
+        "sort_order": 1.0,
+        "is_active": true
+      },
+      {
+        "question": "Оё ман метавонам аз сифр омӯзам?",
+        "answer": "Бале. Дарсҳо аз мафҳумҳои хеле содда сар мешаванд ва қадам ба қадам то истифодаи амалӣ мерасанд.",
+        "sort_order": 2.0,
+        "is_active": true
+      },
+      {
+        "question": "Курс дар куҷо ҷойгир аст?",
+        "answer": "Ҳамаи дарсҳо дар канали пӯшидаи Telegram ҷойгиранд. Пас аз тасдиқи пардохт шумо линки дастрасӣ мегиред.",
+        "sort_order": 3.0,
+        "is_active": true
+      },
+      {
+        "question": "Пас аз пардохт чӣ мешавад?",
+        "answer": "Шумо квитансияро дар сайт мефиристед. Админ онро тафтиш мекунад ва пас аз тасдиқ дар кабинети шумо линки воридшавӣ ба курс пайдо мешавад.",
+        "sort_order": 4.0,
+        "is_active": true
+      },
+      {
+        "question": "Чӣ тавр пардохт кунам?",
+        "answer": "Пардохт бо корти бонкӣ анҷом дода мешавад. Рақами корт дар саҳифаи пардохт нишон дода шудааст ва онро бо як пахш нусхабардорӣ кардан мумкин аст.",
+        "sort_order": 5.0,
+        "is_active": true
+      },
+      {
+        "question": "Чӣ тавр ба курс дохил шавам?",
+        "answer": "Пас аз тасдиқи пардохт ба кабинети худ дароед ва тугмаи «Ворид шудан ба курси Telegram»-ро пахш кунед.",
+        "sort_order": 6.0,
+        "is_active": true
+      },
+      {
+        "question": "Оё видеоҳои ройгон мавҷуданд?",
+        "answer": "Бале, 4 дарси ройгон барои шиносоӣ дастрасанд ва барои тамошо харид лозим нест.",
+        "sort_order": 7.0,
+        "is_active": true
+      },
+      {
+        "question": "Оё курс бо забони тоҷикӣ аст?",
+        "answer": "Бале, ҳамаи дарсҳо ва шарҳҳо бо забони тоҷикӣ омода шудаанд.",
+        "sort_order": 8.0,
+        "is_active": true
+      },
+      {
+        "question": "Барои омӯзиш телефон кифоя аст?",
+        "answer": "Бале. Курс дар Telegram ҷойгир аст ва аз телефони Android ё iPhone пурра кор кардан мумкин аст.",
+        "sort_order": 9.0,
+        "is_active": true
+      },
+      {
+        "question": "Агар савол дошта бошам, ба куҷо нависам?",
+        "answer": "Тавассути тугмаҳои WhatsApp ё Telegram дар сайт ба мо нависед — мо дар давоми рӯз ҷавоб медиҳем.",
+        "sort_order": 10.0,
+        "is_active": true
+      }
+    ],
+    "BankCard": [
+      {
+        "bank_name": "Душанбе Сити",
+        "card_owner": "",
+        "card_number": "",
+        "account_number": "911132772",
+        "note": "",
+        "sort_order": 1.0,
+        "is_active": true
+      },
+      {
+        "bank_name": "Амонатбанк",
+        "card_owner": "",
+        "card_number": "",
+        "account_number": "988072511",
+        "note": "",
+        "sort_order": 2.0,
+        "is_active": true
+      }
+    ]
+  }
+}

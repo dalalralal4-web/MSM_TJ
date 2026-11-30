@@ -1,0 +1,124 @@
+{
+  "_note": "Схемаи entity-ҳо, ки аз коди JavaScript-и сайт барқарор карда шуд. Навъҳо ва маҳдудиятҳо бояд ҳангоми экспорти код тафтиш шаванд.",
+  "_source": "https://suniy-learn-hub.base44.app (client bundle) + API-и оммавии entity-ҳо",
+  "_exported_at": "2026-11-30",
+  "entities": {
+    "User": {
+      "description": "Корбарони система (системаи дохилии Base44). role: user | admin",
+      "fields": {
+        "email": "string",
+        "full_name": "string",
+        "role": "enum(user, admin)"
+      },
+      "access": "auth (оммавӣ нест)"
+    },
+    "SiteSettings": {
+      "description": "Танзимоти сайт — як сабти фаъол",
+      "fields": {
+        "site_name": "string",
+        "logo_url": "string|null",
+        "whatsapp_number": "string",
+        "telegram_username": "string",
+        "telegram_link": "string",
+        "hero_title": "string|null",
+        "hero_subtitle": "string|null",
+        "hero_image_url": "string",
+        "intro_video_url": "string",
+        "about_text": "string",
+        "contact_email": "string"
+      },
+      "access": "public read, admin write"
+    },
+    "Course": {
+      "description": "Курс — як сабти фаъол",
+      "fields": {
+        "title": "string",
+        "subtitle": "string",
+        "description": "string",
+        "price": "number",
+        "sale_price": "number",
+        "promo_text": "string",
+        "features": "array<string>",
+        "image_url": "string",
+        "telegram_link": "string",
+        "telegram_username": "string",
+        "telegram_channel": "string|null",
+        "is_active": "boolean"
+      },
+      "access": "public read, admin write"
+    },
+    "Lesson": {
+      "description": "Дарсҳои курс, гурӯҳбандӣ бо модул",
+      "fields": {
+        "module_title": "string",
+        "module_order": "number",
+        "lesson_order": "number",
+        "title": "string",
+        "description": "string"
+      },
+      "access": "public read, admin write"
+    },
+    "FreeVideo": {
+      "description": "Видеоҳои ройгон (YouTube)",
+      "fields": {
+        "title": "string",
+        "description": "string",
+        "video_url": "string",
+        "thumbnail_url": "string",
+        "sort_order": "number",
+        "is_active": "boolean"
+      },
+      "access": "public read, admin write"
+    },
+    "Faq": {
+      "description": "Саволҳои маъмул",
+      "fields": {
+        "question": "string",
+        "answer": "string",
+        "sort_order": "number",
+        "is_active": "boolean"
+      },
+      "access": "public read, admin write"
+    },
+    "BankCard": {
+      "description": "Кортҳои бонкӣ барои пардохт",
+      "fields": {
+        "bank_name": "string",
+        "card_owner": "string",
+        "card_number": "string",
+        "account_number": "string",
+        "note": "string",
+        "sort_order": "number",
+        "is_active": "boolean"
+      },
+      "access": "public read, admin write"
+    },
+    "Order": {
+      "description": "Фармоишҳои курс",
+      "fields": {
+        "order_number": "string",
+        "full_name": "string",
+        "phone": "string",
+        "telegram_username": "string",
+        "course_title": "string",
+        "amount": "number",
+        "status": "enum(pending, payment_submitted, confirmed, rejected, access_granted)",
+        "receipt_file_uri": "string (private file)",
+        "admin_note": "string",
+        "created_by_id": "string (system)",
+        "created_date": "datetime (system)"
+      },
+      "access": "own records read/write, admin all",
+      "verified": "anonymous GET → [] (RLS дуруст кор мекунад)"
+    }
+  },
+  "server_functions_inferred": [
+    { "purpose": "сохтани фармоиш", "input": "{ full_name, phone, telegram_username }", "output": "Order" },
+    { "purpose": "фиристодани квитансия", "input": "{ orderId, full_name, phone, receipt_file_uri }", "output": "Order (status=payment_submitted)" },
+    { "purpose": "тағйири статус (админ)", "input": "{ orderId, status }", "output": "Order" }
+  ],
+  "storage": {
+    "receipts": "Base44 File Storage — UploadPrivateFile (хусусӣ), CreateFileSignedUrl барои кушодан",
+    "images": "media.base44.com CDN — бояд нусхабардорӣ шавад"
+  }
+}
